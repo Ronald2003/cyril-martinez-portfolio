@@ -28,7 +28,7 @@
       imgs: ["a02-1", "a02-2", "a02-3", "a02-4"]
     },
     {
-      n: 3, title: "AI-Generated Lesson Plan", tag: "AI tool",
+      n: 3, title: "AI Generated Lesson Plan", tag: "AI tool",
       cat: "ai", thumb: "a03-1",
       blurb: "Prompt by prompt, a basic idea becomes a classroom-ready lesson plan.",
       full: "This task showcases a step-by-step prompting process with generative AI to build a lesson plan. Starting from a basic prompt on a chosen topic, the instructions are progressively refined for greater structure and depth before the final draft is reviewed and checked for classroom readiness.",
@@ -36,14 +36,14 @@
       pdfs: [{ title: "DepEd DLP — Grade 9 Skill-Related Fitness", src: "assets/docs/a03-lesson-plan.pdf" }]
     },
     {
-      n: 4, title: "AI-Generated Image", tag: "AI tool",
+      n: 4, title: "AI Generated Image", tag: "AI tool",
       cat: "ai", thumb: "a04-2",
       blurb: "A personal photo reimagined in Studio Ghibli style through descriptive prompting.",
       full: "Focusing on AI-driven image transformation, this activity takes a personal photograph and applies a descriptive prompt to reimagine it in a Studio Ghibli-inspired art style. It demonstrates how real-life snapshots can be stylized into distinct visual aesthetics through generative tools.",
       imgs: ["a04-1", "a04-2", "a04-3", "a04-4"]
     },
     {
-      n: 5, title: "AI-Generated PowerPoint", tag: "AI tool",
+      n: 5, title: "AI Generated PowerPoint Presentation", tag: "AI tool",
       cat: "ai", thumb: "a05-1",
       blurb: "Lesson material rebuilt as a visual deck in Gamma — clean, fast, presentable.",
       full: "Here, written lesson material from Activity 3 is turned into a visual slide deck using Gamma. The process shows how AI presentation tools can organize content cleanly and save prep time while creating more engaging visuals for learners.",
@@ -51,7 +51,7 @@
       pdfs: [{ title: "Mastering Skill-Related Fitness Deck", src: "assets/docs/a05-powerpoint-deck.pdf" }]
     },
     {
-      n: 6, title: "AI-Generated Application", tag: "AI tool",
+      n: 6, title: "AI Generated Application", tag: "AI tool",
       cat: "ai", thumb: "a06-1",
       blurb: "An interactive learning app built on the same lesson theme — animated and active.",
       full: "Building on the lesson theme from Activities 3 and 4, this activity uses AI to design an interactive web-based learning app. With animated elements and active features, it transforms standard lesson ideas into an engaging digital tool that supports deeper comprehension.",
@@ -63,7 +63,7 @@
       }
     },
     {
-      n: 7, title: "Navigating the Digital Age", tag: "Seminar",
+      n: 7, title: "Seminar-Workshop “Navigating The Digital Age”", tag: "Seminar",
       cat: "room", thumb: "a07-1",
       blurb: "Representing UCN at Sorsogon State University’s seminar-workshop with Sir Jake Asis.",
       full: "This entry captures the student’s participation in the “Navigating the Digital Age” seminar-workshop at Sorsogon State University, where Sir Jake Asis spoke as one of the resource persons. Attending as one of only two representatives from UCN made it a standout opportunity to gain practical perspectives on navigating modern digital shifts.",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      n: 8, title: "FutureLearn Community", tag: "Online course",
+      n: 8, title: "Online Community of Learning Through FutureLearn", tag: "Online course",
       cat: "module", thumb: null,
       blurb: "A full FutureLearn course completed in a single day, with peers across the platform.",
       full: "Completing a full FutureLearn course in a single day highlights self-paced professional growth. Interacting with fellow participants and educators across the platform added valuable insights, shared experiences, and varied viewpoints.",
@@ -89,7 +89,7 @@
       imgs: ["a09-1", "a09-2", "a09-3", "a09-4"]
     },
     {
-      n: 10, title: "Innovative Technologies", tag: "Module",
+      n: 10, title: "Innovative Technologies for Teaching, Learning, and Assessment", tag: "Module",
       cat: "module", thumb: null,
       blurb: "All five tasks done, 6/6 on the knowledge check, closing with a reflection.",
       full: "This milestone marks finishing the “Innovative Technologies for Teaching, Learning, and Assessment” module, completing all 5 required tasks and scoring 6/6 on the knowledge check. A closing reflection ties together key takeaways on pairing modern tools with effective teaching and evaluation.",
@@ -97,7 +97,7 @@
       pdfs: [{ title: "Unit 6 — Innovative Technologies Module", src: "assets/docs/a10-unit6-module.pdf" }]
     },
     {
-      n: 11, title: "Ethics & Legal Responsibility", tag: "Module",
+      n: 11, title: "Social, Ethical, and Legal Responsibilities in Technologies Use", tag: "Module",
       cat: "module", thumb: null,
       blurb: "Six tasks done, 7/7 on the knowledge check — digital citizenship, ethics, and law.",
       full: "This entry reflects completing the “Social, Ethical, and Legal Responsibilities in Technology Use” module, finishing all 6 required tasks with a perfect 7/7 knowledge check score. A final reflection summarizes essential lessons on digital citizenship, ethics, and legal responsibilities in tech-supported learning.",
@@ -105,19 +105,19 @@
       pdfs: [{ title: "Unit 7 — Ethics & Legal Responsibility Module", src: "assets/docs/a11-unit7-module.pdf" }]
     },
     {
-      n: 12, title: "Mahirap na Katotohanan", tag: "Advocacy",
+      n: 12, title: "Advocacy Campaign", tag: "Advocacy",
       cat: "advocacy", thumb: "a12-1",
       blurb: "An advocacy campaign on how corruption dominoes through every part of economic growth.",
       full: "This final entry centers on producing an advocacy campaign addressing a national issue under the title “Mahirap na Katotohanan,” which unpacks how corruption sets off a domino effect across every aspect of economic growth.",
       imgs: ["a12-1", "a12-2", "a12-3"],
       video: {
-        title: "Mahirap na Katotohanan — Advocacy Video",
+        title: "Advocacy Campaign — Mahirap na Katotohanan",
         embed: "https://drive.google.com/file/d/1cdW1RZl8wxvnneR7HWjrxmrr2RvJtPgu/preview",
         url: "https://drive.google.com/file/d/1cdW1RZl8wxvnneR7HWjrxmrr2RvJtPgu/view?usp=sharing"
       }
     },
     {
-      n: 13, title: "Deal or No Deal", tag: "Week Talk",
+      n: 13, title: "Week Talk “Deal or No Deal”", tag: "Week Talk",
       cat: "room", thumb: "a13-1",
       blurb: "Pick a number, take the question, answer on the spot — public speaking under the lights.",
       full: "This entry highlights taking on a public speaking challenge during the Week Talk “Deal or No Deal” segment by picking number 2 and answering the question confidently using knowledge built throughout the course.",
