@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyril Martinez — PCK 2 Portfolio / Own the Drift</title>
+<meta name="description" content="The PCK 2 portfolio of Cyril Nica O. Martinez — BPEd 3A. Tokyo Drift comic-poster design: course subject, 13 activities, reflection, and the driver behind the wheel.">
+<meta name="theme-color" content="#07060f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2307060f'/%3E%3Cpath d='M10 40h44l-6 14H16z' fill='%23ff2e88'/%3E%3Ctext x='32' y='34' font-family='Arial Black' font-size='26' fill='%23fff3e0' text-anchor='middle'%3ECM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;500;600&family=Space+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- comic halftone filter for real photos -->
+<svg width="0" height="0" aria-hidden="true">
+  <defs>
+    <filter id="comic-photo">
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0 0.15 0.35 0.5 0.65 0.75 0.85 1"/>
+        <feFuncG type="table" tableValues="0 0.15 0.35 0.5 0.65 0.75 0.85 1"/>
+        <feFuncB type="table" tableValues="0 0.15 0.35 0.5 0.65 0.75 0.85 1"/>
+      </feComponentTransfer>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <pattern id="halftone" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#07060f" opacity=".35"/>
+    </pattern>
+  </defs>
+</svg>
+
+<noscript>
+  <p style="padding:14px 24px;background:#ff2e88;color:#07060f;font-family:monospace;font-size:12px;">
+    This portfolio uses JavaScript for the tab navigation and activity log. Enable JavaScript for the full experience.
+  </p>
+</noscript>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <a class="brand" href="#home">
+    <span class="brand-mark">CM</span>
+    <span class="brand-copy">CYRIL MARTINEZ<small>PCK 2 — PORTFOLIO</small></span>
+  </a>
+
+  <nav class="tabs" role="tablist" aria-label="Portfolio sections">
+    <button class="tab" role="tab" id="tab-home" aria-controls="home" aria-selected="true" data-tab="home"><b>01</b><span>Home</span></button>
+    <button class="tab" role="tab" id="tab-course" aria-controls="course" aria-selected="false" data-tab="course"><b>02</b><span>Course Subject</span></button>
+    <button class="tab" role="tab" id="tab-activity" aria-controls="activity" aria-selected="false" data-tab="activity"><b>03</b><span>Activity</span></button>
+    <button class="tab" role="tab" id="tab-reflection" aria-controls="reflection" aria-selected="false" data-tab="reflection"><b>04</b><span>Reflection</span></button>
+    <button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="false" data-tab="about"><b>05</b><span>About the Author</span></button>
+  </nav>
+
+  <button class="engine" id="engine" aria-pressed="false" title="Play the Tokyo Drift soundtrack">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="engine-label">START ENGINE</span>
+  </button>
+</header>
+
+<main id="main">
+
+  <!-- ============ 01 HOME ============ -->
+  <section class="view is-active" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
+    <div class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="speedlines"></span>
+        <span class="glow"></span>
+        <span class="marks">東京 · PCK 2 · ドリフト</span>
+      </div>
+
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span> SYS.01 — PCK 2 / TECHNOLOGY FOR TEACHING &amp; LEARNING 1</p>
+        <h1 class="hero-title">
+          <span class="line">CYRIL</span>
+          <span class="line line--accent">MARTINEZ</span>
+        </h1>
+        <p class="hero-lede">Buckle up. You’re about to enter the fast lane. Welcome to the digital garage of <strong>Cyril Nica O. Martinez</strong> — 3rd-year BPEd student, ASPERS student leader, court competitor, and relentless chaser of momentum. <em>No brakes, no shortcuts</em> — just pure grit, rhythm, and passion in motion.</p>
+        <div class="hero-cta">
+          <button class="btn btn--primary" data-goto="activity">Start the engine <span aria-hidden="true">▸</span></button>
+          <button class="btn btn--ghost" data-goto="about">Meet the driver</button>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Lap</dt><dd>3<span>rd</span></dd></div>
+          <div><dt>Runs logged</dt><dd>13</dd></div>
+          <div><dt>Knowledge checks</dt><dd>6<span>/6</span> · 7<span>/7</span></dd></div>
+          <div><dt>Driver no.</dt><dd>014</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <span class="big-num">014</span>
+
+        <!-- comic car BACKGROUND (cropped from reference art) -->
+        <div class="car-bg">
+          <img class="car-bg__top" src="assets/img/comic-top.jpg" alt="" width="581" height="390">
+          <img class="car-bg__mid" src="assets/img/cars-5.jpg" alt="" width="716" height="935">
+          <img class="car-bg__bot" src="assets/img/comic-bottom.jpg" alt="" width="581" height="260">
+        </div>
+
+        <!-- profile ONLY -->
+        <span class="profile-comic">DRIFT</span>
+        <figure class="panel panel--sub">
+          <img src="assets/img/profile.jpg" alt="Cyril profile" width="960" height="1280">
+        </figure>
+
+        <span class="sticker sticker--a">BPEd <b>3A</b></span>
+        <span class="sticker sticker--b">ASPERS<br>VP — EXTERNAL</span>
+        <span class="kanji">東京ドリフト</span>
+        <span class="seal">OWN<br>THE<br>DRIFT</span>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+        <span>NO BRAKES</span><i>✦</i><span>NO SHORTCUTS</span><i>✦</i><span>TOKYO DRIFT</span><i>✦</i><span>PCK 2</span><i>✦</i><span>BPEd 3A</span><i>✦</i><span>ASPERS</span><i>✦</i><span>東京ドリフト</span><i>✦</i>
+        <span>NO BRAKES</span><i>✦</i><span>NO SHORTCUTS</span><i>✦</i><span>TOKYO DRIFT</span><i>✦</i><span>PCK 2</span><i>✦</i><span>BPEd 3A</span><i>✦</i><span>ASPERS</span><i>✦</i><span>東京ドリフト</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-grid wrap">
+      <button class="jump" data-goto="course">
+        <span class="jump-num">02</span>
+        <span class="jump-body"><b>Course Subject</b><small>What PCK 2 is, and what it teaches you to build.</small></span>
+        <span class="jump-arrow" aria-hidden="true">▸</span>
+      </button>
+      <button class="jump" data-goto="activity">
+        <span class="jump-num">03</span>
+        <span class="jump-body"><b>The Activity Log</b><small>Thirteen runs — from Teachable Machine to Deal or No Deal.</small></span>
+        <span class="jump-arrow" aria-hidden="true">▸</span>
+      </button>
+      <button class="jump" data-goto="reflection">
+        <span class="jump-num">04</span>
+        <span class="jump-body"><b>Reflection</b><small>What changed between the first lap and this one.</small></span>
+        <span class="jump-arrow" aria-hidden="true">▸</span>
+      </button>
+      <button class="jump" data-goto="about">
+        <span class="jump-num">05</span>
+        <span class="jump-body"><b>About the Author</b><small>The driver, the ladder, the soundtrack, the garage.</small></span>
+        <span class="jump-arrow" aria-hidden="true">▸</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ 02 COURSE SUBJECT ============ -->
+  <section class="view" id="course" role="tabpanel" aria-labelledby="tab-course" tabindex="-1" hidden>
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num" aria-hidden="true">02</span>
+        <p class="kicker"><span class="dot"></span> THE TRACK BRIEF</p>
+        <h2 class="sec-title">COURSE<br><span class="accent">SUBJECT</span></h2>
+        <p class="sec-deck">PCK 2 — Technology for Teaching and Learning 1. Pedagogical Content Knowledge, wired for the digital classroom.</p>
+      </header>
+
+      <article class="brief">
+        <div class="brief-rule" aria-hidden="true"></div>
+        <p class="brief-label">COURSE DESCRIPTION // OFFICIAL</p>
+        <p class="brief-body">This course introduces pre-service teachers to the effective integration of educational technology in teaching and learning. Grounded in <b>Pedagogical Content Knowledge (PCK)</b>, it focuses on how digital tools, resources, and platforms can be used to design engaging, learner-centered, and outcomes-based instruction.</p>
+        <p class="brief-body">Students explore how technology supports lesson planning, content delivery, assessment, collaboration, and inclusive education — while developing core digital competence, practicing ethical and responsible use, and aligning tools with curriculum standards to strengthen teaching effectiveness and student learning.</p>
+        <ul class="chips" aria-label="Course qualities">
+          <li>PCK-grounded</li><li>Learner-centered</li><li>Outcomes-based</li><li>Inclusive</li><li>Ethically wired</li><li>Curriculum-aligned</li>
+        </ul>
+      </article>
+
+      <div class="skill-head">
+        <h3>Four lines to hold</h3>
+        <p>Every module in this course fed one of these corners. The activity log is the proof.</p>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill" style="--i:0">
+          <span class="skill-no">A</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34 20 10l6 10 5-6 11 20z"/><path d="M6 40h36"/></svg>
+          <h3>Design the line</h3>
+          <p>Pick the tool, then the outcome. Lesson planning becomes a race line — engaging, learner-centered, and built backwards from where students need to finish.</p>
+        </article>
+        <article class="skill" style="--i:1">
+          <span class="skill-no">B</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="2"/><path d="M18 40h12M24 34v6"/><path d="m18 18 10 6-10 6z"/></svg>
+          <h3>Hold the drift</h3>
+          <p>Content delivery with visuals, presentations, and interactive apps — keeping attention on the road instead of sliding off it.</p>
+        </article>
+        <article class="skill" style="--i:2">
+          <span class="skill-no">C</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38V16l16-8 16 8v22z"/><path d="M8 38h32M18 38V26h12v12"/></svg>
+          <h3>Read the split</h3>
+          <p>Assessment is telemetry. AI-assisted checks, models, and reflection show what actually landed — not just what was said.</p>
+        </article>
+        <article class="skill" style="--i:3">
+          <span class="skill-no">D</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 8 14v10c0 10 7 16 16 18 9-2 16-8 16-18V14z"/><path d="m18 24 4 4 8-9"/></svg>
+          <h3>Race clean</h3>
+          <p>Digital competence, ethics, and legal responsibility — plus inclusive design, so no learner gets left on the shoulder.</p>
+        </article>
+      </div>
+
+      <div class="course-cta">
+        <div>
+          <p class="minus">WHERE THE THEORY HITS ASPHALT</p>
+          <h3>Thirteen activities. One track.</h3>
+        </div>
+        <button class="btn btn--primary" data-goto="activity">Open the activity log <span aria-hidden="true">▸</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 ACTIVITY ============ -->
+  <section class="view" id="activity" role="tabpanel" aria-labelledby="tab-activity" tabindex="-1" hidden>
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num" aria-hidden="true">03</span>
+        <p class="kicker"><span class="dot"></span> THE RUN LOG</p>
+        <h2 class="sec-title">ACTIVITY</h2>
+        <p class="sec-deck">Thirteen runs on the PCK 2 circuit — AI tools, seminars, modules, and one very loud Deal or No Deal buzzer. Tap a card for the full run.</p>
+      </header>
+
+      <div class="log-bar">
+        <div class="filters" role="group" aria-label="Filter activities">
+          <button class="chip is-on" data-filter="all">All runs <span>13</span></button>
+          <button class="chip" data-filter="ai">AI &amp; digital <span>06</span></button>
+          <button class="chip" data-filter="room">Seminars &amp; talks <span>03</span></button>
+          <button class="chip" data-filter="module">Modules <span>02</span></button>
+          <button class="chip" data-filter="advocacy">Advocacy <span>02</span></button>
+        </div>
+        <p class="log-count" id="log-count">Showing 13 of 13</p>
+      </div>
+
+      <div class="runs" id="runs"></div>
+
+      <p class="log-foot">Screenshots and documents are the author’s own submissions for PCK 2. Files are optimised for the web; full-resolution originals stay with the author.</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 REFLECTION ============ -->
+  <section class="view" id="reflection" role="tabpanel" aria-labelledby="tab-reflection" tabindex="-1" hidden>
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num" aria-hidden="true">04</span>
+        <p class="kicker"><span class="dot"></span> DRIVER’S LOG — FINAL LAP</p>
+        <h2 class="sec-title">REFLECTION</h2>
+        <p class="sec-deck">What the course actually changed — written after the last module, not before it.</p>
+      </header>
+
+      <blockquote class="creed">
+        <p>Success is not final; failure is not fatal: <span class="accent">it is the courage to continue that counts.</span></p>
+        <footer>— bolted to the dashboard</footer>
+      </blockquote>
+
+      <article class="log-sheet">
+        <div class="log-meta">
+          <span>ENTRY 001</span><span>PCK 2</span><span>CYRIL NICA O. MARTINEZ</span><span>BPEd 3A</span>
+        </div>
+
+        <p class="lead-p">When she first enrolled in PCK 2: Technology for Teaching and Learning 1, she assumed the class would primarily revolve around mastering specific apps, digital platforms, and technical tools. However, her outlook gradually evolved. Through the course, she came to see that technology only holds true value when guided by the user’s purpose, imagination, and ethical principles — and that integrating tech into education is fundamentally about bridging subject matter, teaching methods, and students. While digital resources can streamline lesson preparation, visualize abstract concepts, and boost classroom engagement, they can never substitute human discernment, compassion, and authentic care for learners.</p>
+
+        <p>Personally, the course pushed her out of her comfort zone in unexpected ways. She experienced moments of anxiety and self-doubt, particularly when presenting before peers or stepping into unfamiliar, intimidating situations. Yet, confronting those fears showed her that meaningful personal development rarely feels easy at the outset. Each time she relied on her preparation, voiced her insights, and spoke up despite her hesitation, her self-assurance steadily grew. Her greatest sense of pride came not merely from fulfilling course tasks, but from discovering her own resilience, adaptability, and capacity to step up as a leader.</p>
+
+        <p>Above all, PCK 2: Technology for Teaching and Learning 1 underscored that intentional and ethical tech use starts with mindfulness. In an era where screens constantly vie for focus, staying conscious of one’s digital habits — and recognizing when to unplug in order to connect genuinely with others — is essential. Completing this subject leaves her feeling appreciative, capable, and centered: prepared to integrate technology purposefully in her future classroom without ever compromising genuine human connection.</p>
+
+        <p class="sign">— Cyril Nica O. Martinez</p>
+      </article>
+
+      <div class="takeaway-row">
+        <div class="takeaway"><span>01</span><h3>Purpose before platform</h3><p>Apps are the car. Purpose is the driver. The tool never decides where the lesson goes.</p></div>
+        <div class="takeaway"><span>02</span><h3>Volume up on courage</h3><p>Speaking up while still nervous — that was the real skill being practised, not the software.</p></div>
+        <div class="takeaway"><span>03</span><h3>Know when to unplug</h3><p>Ethical, mindful tech use means recognizing when a screen should get out of the way of people.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 ABOUT ============ -->
+  <section class="view" id="about" role="tabpanel" aria-labelledby="tab-about" tabindex="-1" hidden>
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num" aria-hidden="true">05</span>
+        <p class="kicker"><span class="dot"></span> DRIVER PROFILE</p>
+        <h2 class="sec-title">ABOUT THE<br><span class="accent">AUTHOR</span></h2>
+        <p class="sec-deck">The name across the hood: Cyril Nica O. Martinez — 3rd-year BPEd, average yet functional on paper, zero intention of hitting the brakes.</p>
+      </header>
+
+      <div class="about-grid">
+        <aside class="about-left">
+          <figure class="poster">
+            <img src="assets/img/poster-14.webp" alt="Basketball poster of Cyril Martinez in a COED number 14 jersey" width="1200" height="1600" loading="lazy">
+            <figcaption><span>COED · #14</span><b>MARTINEZ</b></figcaption>
+          </figure>
+
+          <dl class="spec">
+            <div><dt>Name</dt><dd>Cyril Nica O. Martinez</dd></div>
+            <div><dt>Born</dt><dd>August 17, 2006</dd></div>
+            <div><dt>Program</dt><dd>BPEd — 3rd Year</dd></div>
+            <div><dt>Block</dt><dd>3A</dd></div>
+            <div><dt>Position</dt><dd>VP for External Affairs, ASPERS</dd></div>
+            <div><dt>Lane</dt><dd>Physical education, leadership, sport</dd></div>
+          </dl>
+
+          <p class="creed-sm">“Life isn’t meant to be cruised in a straight line; it’s all about precision, balance, and taking every sharp corner sideways.”</p>
+        </aside>
+
+        <div class="about-right">
+          <section class="bio" style="--i:0">
+            <h3><span>01</span> Origin</h3>
+            <p>Before the starting lights even flash green, the engine is already roaring — and the name painted across the hood is Cyril Nica O. Martinez, a 3rd-year Bachelor of Physical Education student navigating the track with average yet functional performance, steady control, and zero intention of hitting the brakes.</p>
+            <p>Under the neon glow of ambition and late-night grinds, Cyril stepped onto the circuit on <b>August 17, 2006</b>, twenty years into a high-octane journey fueled by grit and motion. Right now, the speedometer is locked into the third lap of her degree — mastering the mechanics of movement, discipline, and pure adrenaline — a path she genuinely thrives on because physical activity is the one arena where she feels completely at ease.</p>
+          </section>
+
+          <section class="ladder" style="--i:1">
+            <h3><span>02</span> The ladder</h3>
+            <ol>
+              <li><b>1st Year Representative</b><small>First grip on the wheel.</small></li>
+              <li><b>VP for Internal Affairs</b><small>Holding the line inside.</small></li>
+              <li><b>VP for External Affairs</b><small>ASPERS — leading from the apex.</small></li>
+            </ol>
+            <p>When she commits to a lane, she leads the pack.</p>
+          </section>
+
+          <section class="bio" style="--i:2">
+            <h3><span>03</span> The soundtrack</h3>
+            <p>Every run comes with a custom cabin soundtrack — an all-mood playlist stacked with R&amp;B, Pop, and Hip-Hop heavyweights: <b>SZA, NIKI, Kehlani, GIVĒON, and Vedo</b> — setting the tempo before the tires even touch the asphalt. When the bass drops, the rhythm shifts to the beat of the floor, where dancing becomes pure kinetic expression and every step hits like a downshift into a tight hairpin turn.</p>
+          </section>
+
+          <section class="bio" style="--i:3">
+            <h3><span>04</span> The court</h3>
+            <p>That same relentless energy fuels a fierce competitor through intense rallies and fast breaks across <b>basketball, badminton, and volleyball</b> — every match treated like a midnight touge run where split-second reflexes decide the winner.</p>
+          </section>
+
+          <section class="bio" style="--i:4">
+            <h3><span>05</span> The garage</h3>
+            <p>Even her downtime runs on horsepower. Line up the <b>Hot Wheels</b> collection — miniature icons of speed, chrome, and street culture, each die-cast machine a tribute to the thrill of the chase. When the stadium lights fade, she trades the court for the open road: long runs, unplanned hangouts with friends, and new spots with her girlfriend where every mile, detour, and late-night laugh hits just right.</p>
+          </section>
+
+          <section class="bio bio--end" style="--i:5">
+            <p>Through every blown turn and hard-won finish line, she keeps one creed bolted to the dashboard: <em>“Success is not final; failure is not fatal: it is the courage to continue that counts.”</em> Fast-paced, grounded, and relentlessly driven — Cyril isn’t just cruising through the lane. <b>She’s owning the drift.</b></p>
+          </section>
+        </div>
+      </div>
+
+      <div class="strip">
+        <figure><img src="assets/img/marathon.webp" alt="Cyril at a marathon, giving a thumbs up in a pink race bib" width="1200" height="1600" loading="lazy"><figcaption>Race day</figcaption></figure>
+        <figure><img src="assets/img/squad.webp" alt="Group photo of education students outdoors with a COED banner" width="1600" height="1200" loading="lazy"><figcaption>The squad</figcaption></figure>
+        <figure><img src="assets/img/friends.webp" alt="View from a car window on a drive" width="1400" height="1050" loading="lazy"><figcaption>Open road</figcaption></figure>
+        <figure><img src="assets/img/kid.webp" alt="Childhood photo of Cyril in 2007" width="1200" height="900" loading="lazy"><figcaption>Where it started</figcaption></figure>
+        <figure><img src="assets/img/portrait-2.webp" alt="Cyril in a mirror selfie wearing a beanie" width="1200" height="1600" loading="lazy"><figcaption>Night shift</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <span class="brand-mark">CM</span>
+      <p><b>Cyril Nica O. Martinez</b><br>BPEd 3A · PCK 2 — Technology for Teaching and Learning 1</p>
+    </div>
+    <p class="foot-quote">“Fast-paced, grounded, and relentlessly driven — she’s owning the drift.”</p>
+    <div class="foot-meta">
+      <p>Portfolio theme: Tokyo Drift comic-poster. Photos, writing, and activities © Cyril Nica O. Martinez, 2026.</p>
+      <button class="to-top" data-goto="home">Back to the start <span aria-hidden="true">▲</span></button>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ RUN MODAL ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-x" data-close aria-label="Close">✕</button>
+    <div class="modal-media">
+      <div class="modal-stage" id="modal-stage"></div>
+    </div>
+    <div class="modal-body">
+      <p class="modal-tag" id="modal-tag">RUN 01</p>
+      <h2 id="modal-title">Activity</h2>
+      <p id="modal-desc"></p>
+      <dl class="modal-spec" id="modal-spec"></dl>
+      <div class="modal-nav-bar">
+        <button class="modal-step" data-step="-1" aria-label="Previous run">◂ Previous run</button>
+        <button class="modal-step" data-step="1" aria-label="Next run">Next run ▸</button>
+      </div>
+      <p class="modal-hint" id="modal-hint"></p>
+    </div>
+  </div>
+</div>
+
+<audio id="drift-audio" src="assets/audio/tokyo-drift.mp3" loop preload="none"></audio>
+
+<script src="js/main.js"></script>
+</body>
+</html>
